@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskOrganizer - Умный органайзер</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: center; }
+        header { background-color: #4A90E2; color: white; width: 100%; padding: 40px 0; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { margin: 0; font-size: 2.5em; }
+        .container { max-width: 800px; padding: 20px; margin-top: 20px; text-align: center; }
+        .description { font-size: 1.2em; line-height: 1.6; margin-bottom: 30px; }
+        .btn { display: inline-block; background-color: #2ecc71; color: white; padding: 15px 40px; font-size: 1.2em; text-decoration: none; border-radius: 50px; font-weight: bold; transition: background 0.3s, transform 0.2s; box-shadow: 0 4px 10px rgba(46, 204, 113, 0.4); }
+        .btn:hover { background-color: #27ae60; transform: translateY(-2px); }
+        .features { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-top: 40px; text-align: left; }
+        .features h2 { text-align: center; color: #4A90E2; }
+        .features ul { list-style: none; padding: 0; }
+        .features li { padding: 10px 0; font-size: 1.1em; border-bottom: 1px solid #eee; }
+        .features li::before { content: '✅'; margin-right: 10px; }
+        .screenshots { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 30px; }
+        .screenshots img { width: 200px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.15); border: 2px solid #ddd; }
+        footer { margin-top: 50px; padding: 20px; color: #777; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>TaskOrganizer</h1>
+        <p>Ваш личный помощник в мире задач</p>
+    </header>
+    <div class="container">
+        <p class="description">Удобный органайзер для управления повседневными делами. Создавайте задачи, распределяйте их по категориям, устанавливайте приоритеты и не забывайте о важном!</p>
+        <a href="https://github.com/kamildono/taskOrganizer/releases/download/1.0/TaskOrganizer1.apk" class="btn">📥 Скачать APK</a>
+        <div class="screenshots">
+            <img src="screenshots/screen1.png" alt="Создание задачи">
+            <img src="screenshots/screen2.png" alt="Список задач">
+            <img src="screenshots/screen3.png" alt="Настройки">
+        </div>
+        <div class="features">
+            <h2>Ключевые возможности:</h2>
+            <ul>
+                <li>Создание и редактирование задач</li>
+                <li>Система категорий и приоритетов</li>
+                <li>Поиск и фильтрация</li>
+                <li>Статистика выполнения</li>
+            </ul>
+        </div>
+    </div>
+    <footer>&copy; 2026 TaskOrganizer.</footer>
+</body>
+</html>
